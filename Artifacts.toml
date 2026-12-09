@@ -1,34 +1,34 @@
 [[object_store_ffi]]
 arch = "aarch64"
-git-tree-sha1 = "76f5df78ab4ec4600d8012071b914736cdde2b97"
+git-tree-sha1 = "b0b60c97ff4966a27c93139f1f6d8ec1d9d96404"
 os = "macos"
 
     [[object_store_ffi.download]]
-    sha256 = "7cc6d9243cf604aeb85b045ef6798d795c2095ccd44cbd89632b090b34225fa0"
-    url = "https://github.com/JuliaBinaryWrappers/object_store_ffi_jll.jl/releases/download/object_store_ffi-v0.12.8+0/object_store_ffi.v0.12.8.aarch64-apple-darwin.tar.gz"
+    sha256 = "57ee5f3baec9b5af45ac414d2f01b69c67439c3b3607a8ae16efe7942ea6e9ca"
+    url = "https://github.com/JuliaBinaryWrappers/object_store_ffi_jll.jl/releases/download/object_store_ffi-v0.12.9+0/object_store_ffi.v0.12.9.aarch64-apple-darwin.tar.gz"
 [[object_store_ffi]]
 arch = "aarch64"
-git-tree-sha1 = "6a93dc96b61c732e5a98425957ba75a08ff63056"
+git-tree-sha1 = "1abb9c7196c0eb2f38dec82cc446efb082159e11"
 libc = "glibc"
 os = "linux"
 
     [[object_store_ffi.download]]
-    sha256 = "204220461016d59153f9afbe09e79076d04e84d6e98c37774a27bc23bcb7bf63"
-    url = "https://github.com/JuliaBinaryWrappers/object_store_ffi_jll.jl/releases/download/object_store_ffi-v0.12.8+0/object_store_ffi.v0.12.8.aarch64-linux-gnu.tar.gz"
+    sha256 = "d0f79a8c6c8be75abac45932c098c31bda26e6f27105b1ee2153872858189051"
+    url = "https://github.com/JuliaBinaryWrappers/object_store_ffi_jll.jl/releases/download/object_store_ffi-v0.12.9+0/object_store_ffi.v0.12.9.aarch64-linux-gnu.tar.gz"
 [[object_store_ffi]]
 arch = "x86_64"
-git-tree-sha1 = "c52537cc5aa3dba083e005b722c5f8a9805d86e2"
+git-tree-sha1 = "35002b607b2102bdf1dcdd84168c313c57749239"
 os = "macos"
 
     [[object_store_ffi.download]]
-    sha256 = "bea2ef3044627278daa77027d255ee59d398d18cd25d5479704150e711f24cb3"
-    url = "https://github.com/JuliaBinaryWrappers/object_store_ffi_jll.jl/releases/download/object_store_ffi-v0.12.8+0/object_store_ffi.v0.12.8.x86_64-apple-darwin.tar.gz"
+    sha256 = "6f55f219ea136a082dc90c27a535bfcb823bb846d16d30deb259c0b9d85b5231"
+    url = "https://github.com/JuliaBinaryWrappers/object_store_ffi_jll.jl/releases/download/object_store_ffi-v0.12.9+0/object_store_ffi.v0.12.9.x86_64-apple-darwin.tar.gz"
 [[object_store_ffi]]
 arch = "x86_64"
-git-tree-sha1 = "7e697b559ec7b2a61edd7dc36b852ce46787000c"
+git-tree-sha1 = "90e1abd14a43375df18c5577c8c7d31816b0785c"
 libc = "glibc"
 os = "linux"
 
     [[object_store_ffi.download]]
-    sha256 = "97f4bfce212d167882b585921441d6c5a235e64b1d1742ebc996bc777bbd32ae"
-    url = "https://github.com/JuliaBinaryWrappers/object_store_ffi_jll.jl/releases/download/object_store_ffi-v0.12.8+0/object_store_ffi.v0.12.8.x86_64-linux-gnu.tar.gz"
+    sha256 = "cedc5afc285ac215bcba216b38f1b43468b48706cd39ceefb910b04b0186e7d8"
+    url = "https://github.com/JuliaBinaryWrappers/object_store_ffi_jll.jl/releases/download/object_store_ffi-v0.12.9+0/object_store_ffi.v0.12.9.x86_64-linux-gnu.tar.gz"
